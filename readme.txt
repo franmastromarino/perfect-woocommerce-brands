@@ -4,12 +4,12 @@ Donate link: https://quadlayers.com/products/perfect-woocommerce-brands/
 Tags: woocommerce, woocommerce brands, woocommerce product, woocommerce manufacturer, woocommerce supplier, e-commerce
 Requires at least: 4.7
 Requires PHP: 5.6
-Tested up to: 7.1
-Stable tag: 3.6.17
+Tested up to: 7.2
+Stable tag: 3.6.18
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 4.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 
 Perfect Brands for WooCommerce allows you to show product brands in your WooCommerce based store
 
@@ -94,6 +94,10 @@ You can also contribute [translating the plugin](https://translate.wordpress.org
 
 
 == Changelog ==
+
+= 3.6.18 =
+* WooCommerce 11.4.1 compatibility
+* WordPress 7.2 compatibility
 
 = 3.6.17 =
 * WooCommerce 11.3.1 compatibility
